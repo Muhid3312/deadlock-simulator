@@ -4,7 +4,9 @@ A Python-based application for operating system deadlock analysis and resource m
 
 ## Project Screenshot
 
-![Deadlock Detection & Avoidance Tool](images/deadlock-simulator.png)
+## Project Screenshot
+
+![Deadlock Detection & Avoidance Tool](deadlock-simulator.png)
 
 ## Features
 
