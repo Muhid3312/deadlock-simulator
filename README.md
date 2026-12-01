@@ -1,8 +1,25 @@
-# Deadlock Simulator
-Banker's Algorithm, deadlock detection, wait-for graph and recovery suggestion.
+# Deadlock Detection & Avoidance Tool
 
-## Run
+A Python-based application for operating system deadlock analysis and resource management.
+
+## Project Screenshot
+
+![Deadlock Detection & Avoidance Tool](images/deadlock-simulator.png)
+
+## Features
+
+- Banker's Algorithm
+- Deadlock Detection
+- Resource Allocation Graph
+- Wait-for Graph
+- Deadlock Recovery Suggestions
+
+## How to Run
+
+```bash
 python app.py
+```
 
 ## Download
-Get the .exe from the Releases section on the right.
+
+Get the `.exe` file from the Releases section of this repository.
