@@ -2,7 +2,6 @@
 
 A Python-based application for operating system deadlock analysis and resource management.
 
-## Project Screenshot
 
 ## Project Screenshot
 
